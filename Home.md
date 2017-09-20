@@ -1,5 +1,7 @@
 Welcome to the LemFugittAwards wiki!
 
+![](https://github.com/planetbb/LemFugittAwards/blob/master/LemFugitt.jpg)
+
 ### Have at least 10 Founding Members
 ### Get a license to use this name
 ### Get a domain and server to host the website (or Just Facebook Page / Youtube Channel)
